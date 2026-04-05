@@ -1,0 +1,10 @@
+venv/
+backend/venv/
+*.pth
+backend/model/
+frontend/node_modules/
+__pycache__/
+*.pyc
+*.dll
+.next/
+frontend/venv/
